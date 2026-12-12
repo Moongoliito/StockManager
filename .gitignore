@@ -1,0 +1,19 @@
+# Maven
+target/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Archivos compilados
+*.class
+*.jar
+
+# Datos locales
+productos.json
+inventario.csv
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
